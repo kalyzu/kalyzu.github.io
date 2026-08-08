@@ -1,0 +1,132 @@
+@font-face {
+    font-family: "Bricolage Grotesque";
+    src: url("../fonts/BricolageGrotesque.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        sans-serif;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #000;
+    color: ##212121;
+}
+
+button {
+    cursor: pointer;
+}
+
+.main-card {
+    background: #111;
+    color: #888;
+    font-family: monospace;
+    font-size: 125%;
+    padding: 20px;
+    padding-top:;
+    margin-top: 35px;
+    border-radius: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    border: 1px solid #4dc153;
+}
+
+header {
+    text-align: center;
+    font-family:
+        Bricolage Grotesque,
+        sans-serif;
+    color: #4dc153;
+}
+
+.nameplate {
+    font-size: 100px;
+    font-weight: bold;
+    margin: -20px;
+    margin-bottom: -20px;
+    color: #4dc153;
+}
+
+.media-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.media-container img {
+    max-width: 75px;
+    height: auto;
+}
+
+h2 {
+    margin: 0;
+    color: #4dc153;
+    font-weight: 600;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    font-family:
+        Bricolage Grotesque,
+        sans-serif !important;
+}
+
+h3 {
+    margin: 0;
+    color: #4dc153;
+}
+
+/* Scalable project cards for later expansion */
+.project-card {
+    background: #222;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.links button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #222;
+    padding: 5px;
+    border: 1px solid #777;
+    border-radius: 8px;
+}
+
+.small {
+    font-size: 80%;
+}
+
+footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+footer a {
+    color: #777;
+}
+
+::selection {
+    background-color: #4dc153;
+    color: #222;
+}
+
+/* Thanks Gemini for starfield */
+#starfield {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kalyzu</title>
+    <link rel="preload" href="fonts/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="img/round-pfp.png">
+</head>
+<body>
+
+    <canvas id="starfield"></canvas>
+
+    <div class="content">
+        <header>
+            <div class="media-container">
+                <img src="img/round-pfp.png" alt="My profile picture">
+                <p class="nameplate">kalyzu</p>
+            </div>
+            <p>Learning to code & building cool things.</p>
+        </header>
+        <section class="main-card"
+            <main>
+                <section class="about">
+                    <h2>About Me</h2>
+                    <p>I like to code. Other than that, I'm just a normal guy learning new things.</p>
+                    <p>I got into coding because of Scratch, now I'm learning thing like backend web dev, Rust, Python...</p>
+
+                </section>
+
+                <section class="links">
+                    <h2>Find me elsewhere</h2>
+                    <a href="https://github.com/kalyzu" target="_blank" rel="noopener noreferrer">
+                        <button type="button" aria-label="My Github">
+                            <img src="img/github.svg" alt="" width="30">
+                        </button>
+                    </a>
+                    <p class="small"><em>Very empty here. TODO: Get social media. Or not, hmm...</em></p>
+                </section>
+
+                <!--
+                <section class="projects">
+                    <h2>My Projects</h2>
+                    <div class="project-card">
+                        <h3>BetterBackpack</h3>
+                        <p>A better backpack for scratch and turbowarp desktop.</p>
+                    </div>
+                </section>
+                -->
+            </main>
+
+        </section>
+        <footer>
+            <p>&copy; <span id="year"></span> kalyzu. Icons by <a href="https://icons8.com/">icons8</a>. My logo by <a href="https://scratch.mit.edu/users/-ats__/">-ats__</a></p>
+        </footer>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script src="scripts/stars.js"></script>
+</body>
+</html>
