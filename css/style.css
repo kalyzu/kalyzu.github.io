@@ -91,6 +91,11 @@ h3 {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
+.links h2 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
 .links button {
     display: inline-flex;
     align-items: center;
